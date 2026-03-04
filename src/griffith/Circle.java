@@ -23,12 +23,13 @@ public class Circle extends Shape {
 
     @Override
     public double area() {
-        return 0.0;   // STUB
+        return Math.PI * radius * radius;
     }
 
     @Override
     public double perimeter() {
-        return 0.0;   // STUB
+        return 2 * Math.PI * radius;
+    
     }
 
     @Override
