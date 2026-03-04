@@ -31,12 +31,13 @@ public class RightAngledTriangle extends Shape {
 
     @Override
     public double area() {
-        return 0.0;   // STUB
+        return (legA * legB) / 2;
     }
 
     @Override
     public double perimeter() {
-        return 0.0;   // STUB
+        return legA + legB + Math.sqrt(legA * legA + legB * legB);
+    
     }
 
     @Override
