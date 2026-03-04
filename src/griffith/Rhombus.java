@@ -31,12 +31,12 @@ public class Rhombus extends Shape {
 
     @Override
     public double area() {
-        return 0.0;   // STUB
+        return side * side * Math.sin(Math.toRadians(angleInDegrees));
     }
 
     @Override
     public double perimeter() {
-        return 0.0;   // STUB
+        return 4 * side;
     }
 
     @Override
