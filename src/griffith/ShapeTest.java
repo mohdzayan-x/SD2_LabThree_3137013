@@ -10,12 +10,12 @@ import java.util.ArrayList;
 
 public class ShapeTest {
 	    
-	    @Test
-	    public void testRhombus() {
-	        Rhombus r = new Rhombus("TestRhombus", 4.0, 30.0);
-	        
-	        assertEquals("TestRhombus (side = 4.0, angle = 30.0°)", r.toString());
-	        assertEquals(8.0, r.area(), 0.1);           // 4*4*sin(30°)
-	        assertEquals(16.0, r.perimeter(), 0.1);     // 4*side
-	    }
+	@Test
+	public void testRightAngledTriangle() {
+	    RightAngledTriangle t = new RightAngledTriangle("TestTriangle", 3.0, 4.0);
+	    
+	    assertEquals("TestTriangle (legs = 3.0, 4.0)", t.toString());
+	    assertEquals(6.0, t.area(), 0.1);      // (3*4)/2
+	    assertEquals(12.0, t.perimeter(), 0.1); // 3+4+5
+	}
 	}
